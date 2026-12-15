@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DrVeda × Digistick — Content Production</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--soft:#5d5f61;--line:#e6e2d9;--cream:#fbf7ee;--gold:#d39b16;--goldl:#fff3cf}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:15px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.12}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.gold{color:var(--gold)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+
+header{padding:28px 0 56px;background:linear-gradient(180deg,#fff 0%,#fffaf0 60%,#fff3cf 100%)}
+.logos{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logos .dv{height:36px}.logos .ds{height:24px}.logos .hp{height:40px}.logos span{color:#aaa;font-size:20px}
+h1{font-size:clamp(36px,6.4vw,66px);margin:46px 0 16px}
+.intro{font-size:18px;color:#333;max-width:720px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600}
+
+section{padding:64px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--cream)}
+h2{font-size:clamp(28px,4.4vw,42px);margin-bottom:10px}
+.lead{font-size:16.5px;color:var(--soft);max-width:740px;margin-bottom:26px}
+
+.vids{display:grid;gap:16px}
+.v4{grid-template-columns:repeat(4,1fr)}
+.v2{grid-template-columns:repeat(2,minmax(0,300px))}
+.vid{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.vid p{padding:10px 14px 14px;font-size:13.5px;font-weight:600}
+
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.points div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px;color:#333}
+.points b{display:block;font-size:15px;margin-bottom:4px;color:var(--ink)}
+
+.cta{text-align:center;background:#111;color:#fff;border:0}
+.cta h2{color:#fff}.cta p{color:#cfcfcf;max-width:620px;margin:0 auto}
+.cta img{height:26px;margin-top:26px;filter:brightness(0) invert(1)}
+.cta small{display:block;margin-top:8px;color:#999;font-size:12.5px}
+
+@media(max-width:900px){.v4{grid-template-columns:1fr 1fr}.points{grid-template-columns:1fr}}
+@media(max-width:520px){.v2{grid-template-columns:1fr 1fr}.vids{gap:10px}.vid p{font-size:12.5px;padding:8px 10px 10px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logos"><img class="dv" src="assets/logo_trim.png" alt="DrVeda"><span>×</span><img class="ds" src="assets/digistick_logo_color.png" alt="Digistick"><span>+</span><img class="hp" src="assets/hp_logo.png" alt="HypePanda"></div>
+    <h1>Your complete <span class="gold">content production</span> partner.</h1>
+    <p class="intro">Digistick can take care of DrVeda's full content production: ideas, scripts, shoots, creators, AI videos and editing, all in one place. Below are the two kinds of videos we can deliver for your performance marketing.</p>
+    <div class="pills"><span>Ideas & scripts</span><span>Studio shoots</span><span>Creator videos</span><span>AI storytelling</span><span>Editing for ads</span></div>
+  </div>
+</header>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kicker">01 · Creator videos</div>
+    <h2>Real creators, <span class="gold">videos like these</span></h2>
+    <p class="lead">Through HypePanda, our creator platform, we bring verified beauty and lifestyle creators who make honest, ready-to-run videos for DrVeda: first use, get-ready-with-me, texture tests and reviews.</p>
+    <div class="vids v4">
+      <div class="vid"><video src="v/ugc_chilled_roller.mp4" poster="poster/ugc_chilled_roller.jpg" controls playsinline preload="metadata"></video><p>Chilled roller review</p></div>
+      <div class="vid"><video src="v/ugc_undereye_stick.mp4" poster="poster/ugc_undereye_stick.jpg" controls playsinline preload="metadata"></video><p>Under-eye try-on + offer code</p></div>
+      <div class="vid"><video src="v/ugc_grwm_glow.mp4" poster="poster/ugc_grwm_glow.jpg" controls playsinline preload="metadata"></video><p>Get ready with me</p></div>
+      <div class="vid"><video src="v/ugc_sunscreen.mp4" poster="poster/ugc_sunscreen.jpg" controls playsinline preload="metadata"></video><p>Texture test</p></div>
+    </div>
+    <div class="points">
+      <div><b>Right creator for each product</b>Skincare creators, moms, fitness and travel creators, matched to the product.</div>
+      <div><b>Ready to run as ads</b>Every video comes with ad rights and multiple opening hooks.</div>
+      <div><b>Handled end to end</b>We brief, check, edit and manage payment for you.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">02 · AI videos</div>
+    <h2>AI videos with <span class="gold">proper storytelling</span></h2>
+    <p class="lead">For AI, we don't just make a face talking about a product. We make proper story videos: a real problem, a relatable moment, the routine and the product as the answer, with your real DrVeda bottle and logo.</p>
+    <div class="vids v2">
+      <div class="vid"><video src="v/ai_serum.mp4" poster="poster/ai_serum.jpg" controls playsinline preload="metadata"></video><p>AI story: problem → routine → product</p></div>
+      <div class="vid"><video src="v/ai_hair_oil.mp4" poster="poster/ai_hair_oil.jpg" controls playsinline preload="metadata"></video><p>AI creator presenting the product</p></div>
+    </div>
+    <div class="points">
+      <div><b>Stories, not just talking heads</b>Every video has a hook, a moment people relate to and a clear ending.</div>
+      <div><b>Fast and scalable</b>Many fresh videos a week to test, without a shoot.</div>
+      <div><b>Your real product</b>The real DrVeda bottle and logo, in Hinglish, in your brand style.</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Let's build DrVeda's content together.</h2>
+    <p>Creators, AI storytelling and full production, from one team. Tell us which style you'd like to start with, and we'll share the first ideas and scripts.</p>
+    <img src="assets/digistick_logo_color.png" alt="Digistick">
+    <small>Digistick Services Pvt. Ltd. · Noida · digistick.in</small>
+  </div>
+</section>
+
+<script>
+// only one video plays at a time
+const vids=[...document.querySelectorAll('video')];
+vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v)o.pause()})));
+</script>
+</body>
+</html>
